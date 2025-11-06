@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ArtBeauty - Салон красоты</title>
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Material Icons -->
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="/static/style.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💇‍♀️</text></svg>">
+</head>
+
+    <!-- Навигация -->
+    <nav class="navbar navbar-expand-lg navbar-light fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#home">
+                <i class="material-icons">spa</i> ArtBeauty
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#home">Главная</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">О нас</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#services">Услуги</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#masters">Мастера</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#booking">Запись</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contacts">Контакты</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero секция -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="row align-items-center min-vh-100">
+                <div class="col-lg-6">
+                    <div class="hero-content">
+                        <h1 class="display-4 fw-bold mb-4">Современный салон красоты</h1>
+                        <p class="lead mb-4">Где каждая гостья получает персональный уход и ощущает себя особенной</p>
+                        <div class="d-flex gap-3 flex-wrap">
+                            <button class="btn btn-primary btn-lg" onclick="scrollToSection('booking')">
+                                <i class="material-icons">calendar_today</i> Записаться
+                            </button>
+                            <button class="btn btn-outline-light btn-lg" onclick="scrollToSection('services')">
+                                <i class="material-icons">menu_book</i> Услуги
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="hero-image">
+                        <div class="floating-card">
+                            <i class="material-icons">face</i>
+                            <span>Красота</span>
+                        </div>
+                        <div class="floating-card" style="animation-delay: 0.2s;">
+                            <i class="material-icons">content_cut</i>
+                            <span>Стиль</span>
+                        </div>
+                        <div class="floating-card" style="animation-delay: 0.4s;">
+                            <i class="material-icons">spa</i>
+                            <span>Уход</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- О нас -->
+    <section id="about" class="py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <div class="about-image">
+                        <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Салон красоты" class="img-fluid rounded-3 shadow">
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <h2 class="display-5 fw-bold mb-4">О нашем салоне</h2>
+                    <p class="mb-4">В нашем пространстве — уютная атмосфера, стильный интерьер и высокий уровень сервиса. Мы предлагаем полный спектр парикмахерских услуг, стрижки, укладки, сложное и креативное окрашивание, восстановление волос.</p>
+                    <div class="row g-3">
+                        <div class="col-6">
+                            <div class="feature-card">
+                                <i class="material-icons text-primary">verified</i>
+                                <h5>Профессиональные мастера</h5>
+                                <p>Опытные специалисты с индивидуальным подходом</p>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="feature-card">
+                                <i class="material-icons text-primary">eco</i>
+                                <h5>Качественные материалы</h5>
+                                <p>Используем только профессиональную косметику</p>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="feature-card">
+                                <i class="material-icons text-primary">trending_up</i>
+                                <h5>Современные тренды</h5>
+                                <p>Следим за последними тенденциями моды</p>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="feature-card">
+                                <i class="material-icons text-primary">loyalty</i>
+                                <h5>Бонусная программа</h5>
+                                <p>Скидки для постоянных клиентов</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Услуги -->
+    <section id="services" class="py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="display-5 fw-bold">Наши услуги</h2>
+                <p class="lead text-muted">Полный спектр услуг для вашей красоты</p>
+            </div>
+            <div class="row g-4" id="services-grid">
+                <!-- Услуги будут загружены через JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Мастера -->
+    <section id="masters" class="py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="display-5 fw-bold">Наши мастера</h2>
+                <p class="lead text-muted">Профессионалы своего дела</p>
+            </div>
+            <div class="row g-4" id="masters-grid">
+                <!-- Мастера будут загружены через JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Запись -->
+    <section id="booking" class="py-5 bg-light">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="booking-form-card">
+                        <div class="text-center mb-5">
+                            <h2 class="display-5 fw-bold">Запись на услугу</h2>
+                            <p class="lead text-muted">Заполните форму и мы свяжемся с вами</p>
+                        </div>
+                        <form id="booking-form">
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <label for="name" class="form-label">Ваше имя *</label>
+                                    <input type="text" class="form-control" id="name" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="phone" class="form-label">Телефон *</label>
+                                    <input type="tel" class="form-control" id="phone" placeholder="+7(999)123-45-67" 
+                                           title="Введите номер в формате +7(999)123-45-67" required>
+                                    <div class="form-text">Формат: +7(999)123-45-67 или 89991234567</div>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="service" class="form-label">Услуга *</label>
+                                    <select class="form-select" id="service" required>
+                                        <option value="">Выберите услугу</option>
+                                    </select>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="master" class="form-label">Мастер *</label>
+                                    <select class="form-select" id="master" required>
+                                        <option value="">Выберите мастера</option>
+                                    </select>
+                                </div>
+                                <div class="col-12">
+                                    <label for="date" class="form-label">Желаемая дата и время *</label>
+                                    <input type="text" class="form-control" id="date" placeholder="ДД.MM.YYYY или ДД.MM.YYYY ЧЧ:ММ" required>
+                                </div>
+                                <div class="col-12">
+                                    <label for="comments" class="form-label">Комментарии</label>
+                                    <textarea class="form-control" id="comments" rows="3" placeholder="Ваши пожелания..."></textarea>
+                                </div>
+                                <div class="col-12 text-center">
+                                    <button type="submit" class="btn btn-primary btn-lg">
+                                        <i class="material-icons">send</i> Записаться
+                                    </button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Контакты -->
+    <section id="contacts" class="py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <h2 class="display-5 fw-bold mb-4">Контакты</h2>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <i class="material-icons">location_on</i>
+                            <div>
+                                <h5>Адрес</h5>
+                                <p>г. Москва, ул. Примерная, д. 1</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="material-icons">phone</i>
+                            <div>
+                                <h5>Телефон</h5>
+                                <p><a href="tel:+79991234567">+7(999)123-45-67</a></p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="material-icons">schedule</i>
+                            <div>
+                                <h5>Время работы</h5>
+                                <p>Пн-Пт: 10:00 - 20:00<br>Сб-Вс: 10:00 - 18:00</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="material-icons">email</i>
+                            <div>
+                                <h5>Email</h5>
+                                <p><a href="mailto:info@artbeauty.ru">info@artbeauty.ru</a></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="map-container">
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2245.123456789!2d37.617633!3d55.755826!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNTXCsDQ1JzIxLjAiTiAzN8KwMzcnMDMuNSJF!5e0!3m2!1sen!2sru!4v1234567890"
+                            width="100%" 
+                            height="400" 
+                            style="border:0;" 
+                            allowfullscreen="" 
+                            loading="lazy">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Чат виджет -->
+    <div class="chat-widget" id="chat-widget">
+        <button class="chat-toggle" onclick="toggleChat()">
+            <i class="material-icons">chat</i>
+        </button>
+        <div class="chat-container" id="chat-container">
+            <div class="chat-header">
+                <h6><i class="material-icons">support_agent</i> Консультант</h6>
+                <button class="btn-close" onclick="toggleChat()"></button>
+            </div>
+            <div class="chat-messages" id="chat-messages">
+                <div class="message bot-message">
+                    <p>Здравствуйте! Я консультант салона ArtBeauty. Чем могу помочь?</p>
+                </div>
+            </div>
+            <div class="chat-input">
+                <div class="input-group">
+                    <input type="text" class="form-control" id="chat-input" placeholder="Введите сообщение...">
+                    <button class="btn btn-primary" onclick="sendMessage()">
+                        <i class="material-icons">send</i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <h5>ArtBeauty</h5>
+                    <p>Современный салон красоты с персональным подходом</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <p>&copy; 2024 ArtBeauty. Все права защищены.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="/static/script.js"></script>
+
+</body>
+</html>

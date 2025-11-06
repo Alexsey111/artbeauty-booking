@@ -1,0 +1,13 @@
+{
+    "cursor.general.globalCursorIgnoreList": [
+        "**/*.key",
+        "**/*.pem",
+        "**/*.pfx",
+        "**/*.p12",
+        "**/*.crt",
+        "**/*.cer",
+        "**/id_rsa",
+        "**/id_dsa",
+        "**/.ssh/id_*"
+    ]
+}

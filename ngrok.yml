@@ -1,0 +1,13 @@
+version: "2"
+update_channel: stable
+
+tunnels:
+  flask-app:
+    proto: http
+    addr: 5000
+    inspect: false
+
+  telegram-webhook:
+    proto: http
+    addr: 5000
+    inspect: false

@@ -1,10 +1,49 @@
+# 🔒 Конфиденциальные файлы и ключи
 .env
+*.env
 credentials.json
-*.json
-winged-zodiac-*.json
 *service-account*.json
 *service_account*.json
-venv/
+winged-zodiac-*.json
+
+# 🐍 Python кэш и сборка
 __pycache__/
+*.py[cod]
+*$py.class
+*.pyo
 *.pyc
+
+# 📦 Виртуальные окружения
+venv/
+.env/
+.venv/
+env/
+ENV/
+
+# 🧱 Артефакты сборки и дистрибутива
+build/
+dist/
+*.egg-info/
+*.egg
+
+# 🧰 IDE / редакторы
+.idea/
+.vscode/
+
+# 🗒️ Логи
 *.log
+
+# 💻 Системные файлы
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 📊 Тестовые отчеты / временные
+.coverage
+.pytest_cache/
+.tox/
+.mypy_cache/
+
+# 📁 Бэкапы
+*.bak
+*.swp
